@@ -18,4 +18,4 @@ kallisto quant \
 
 ## Quality control
 
-* Scater (see [Resources](Resources))
+* `scater` (see [Resources](Resources))
