@@ -10,10 +10,10 @@
 
 ```
 kallisto quant \
-  --index=$kallistoIdx \
-  --output-dir=$kallistoDir/$cell \
-  $fastqFolder/${cell}_1.fastq.gz \
-  $fastqFolder/${cell}_2.fastq.gz
+    --index=$kallistoIdx \
+    --output-dir=$kallistoDir/$cell \
+    $fastqFolder/${cell}_1.fastq.gz \
+    $fastqFolder/${cell}_2.fastq.gz
 ```
 
 ## Quality control
