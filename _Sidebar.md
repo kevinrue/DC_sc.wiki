@@ -1,5 +1,4 @@
 # Go to
 
-[Home](Home)
-
-[Resources](Resources) 
+* [Home](Home)
+* [Resources](Resources) 
