@@ -1,17 +1,5 @@
-# Overview
+Welcome to the DC_sc wiki!
 
-## Raw data
+## Quick links
 
-* `fastq.gz` files
-* Paired-end
-* `2x75` bp
-
-## Alignment
-
-```
-kallisto quant \
-  --index=$kallistoIdx \
-  --output-dir=$kallistoDir/$cell \
-  $fastqFolder/${cell}_1.fastq.gz \
-  $fastqFolder/${cell}_2.fastq.gz
-```
+* [Pipeline](Pipeline)
