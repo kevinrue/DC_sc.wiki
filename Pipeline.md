@@ -4,7 +4,7 @@
 
 * `fastq.gz` files
 * Paired-end
-* `2x75` bp
+* `2 x 75` bp
 
 ## Alignment
 
