@@ -15,3 +15,7 @@ kallisto quant \
   $fastqFolder/${cell}_1.fastq.gz \
   $fastqFolder/${cell}_2.fastq.gz
 ```
+
+## Quality control
+
+* Scater (see [Resources](Resources))
